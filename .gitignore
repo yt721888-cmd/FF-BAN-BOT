@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Data files
+*.json
+*.db
+*.sqlite
+*.sqlite3
+
+# Media files
+*.mp4
+*.mp3
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+*.out
+
+# Environment variables
+.env
+.env.local
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Render
+render.yaml
